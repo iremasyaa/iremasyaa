@@ -56,6 +56,7 @@
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="50" height="50" alt="C#" style="margin: 0 5px;" />
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" width="50" height="50" alt=".NET" style="margin: 0 5px;" />
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="50" height="50" alt="Java" style="margin: 0 5px;" />
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="50" height="50" alt="Python" style="margin: 0 5px;" />
       <br><br>
     </td>
     <td align="center">
@@ -95,12 +96,23 @@
   </td>
   </tr>
   <tr>
-    <td width="50%" colspan="2" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/iremasyaa/c-cpp-programming-exercises"><img src="https://img.shields.io/badge/🧮_C--CPP_Programming_Exercises-3B82F6?style=for-the-badge&labelColor=2C2C2A" /></a><br/><br/>
       C and C++ dersleri ve pratikleri kapsamında yazdığım temel çözüm çözümleri ve problem çözmeleri.
       <br/><br/>
       <a href="https://github.com/iremasyaa/c-cpp-programming-exercises">
         <img src="https://img.shields.io/badge/GitHub-Depoyu_İncele-3B82F6?style=flat-square&logo=github&logoColor=white" alt="GitHub Repo" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/iremasyaa/Retro-Game-Collection"><img src="https://img.shields.io/badge/🕹️_Retro_Game_Collection-0891B2?style=for-the-badge&labelColor=2C2C2A" /></a><br/><br/>
+      Saf JavaScript ve WebGL ile yazılmış, tarayıcıda oynanan 10 oyunluk retro koleksiyon: 3D satranç, tavla ve dama, Amiral Battı, Mayın Tarlası ve daha fazlası. Tek HTML dosyası, internetsiz çalışır.
+      <br/><br/>
+      <a href="https://github.com/iremasyaa/Retro-Game-Collection">
+        <img src="https://img.shields.io/badge/GitHub-Depoyu_İncele-0891B2?style=flat-square&logo=github&logoColor=white" alt="GitHub Repo" />
+      </a>
+      <a href="https://iremasyaa.github.io/Retro-Game-Collection/">
+        <img src="https://img.shields.io/badge/Canlı_Demo-Oyna-0891B2?style=flat-square&logo=githubpages&logoColor=white" alt="Canlı Demo" />
       </a>
     </td>
   </tr>
