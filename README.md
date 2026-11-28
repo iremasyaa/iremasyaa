@@ -1,128 +1,65 @@
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
-
 <div align="center">
 
-  <a href="https://github.com/iremasyaa">
-    <img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=700&size=34&pause=1000&color=FF69B4&center=true&vCenter=true&width=700&height=60&lines=%E2%9C%A6+Hi,+I+am+%C4%B0rem+%E2%9C%A6" alt="Hi, I am İrem" />
-  </a>
-  <br>
-  <a href="https://github.com/iremasyaa">
-   <img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=900&size=24&pause=1000&color=8A2BE2&center=true&vCenter=true&width=700&height=50&lines=%E2%8B%86+Computer+Engineering+Student+%E2%8B%86" alt="Computer Engineering Student" />
-  </a>
+<img src="./assets/header.svg" width="100%" alt="İrem Altun"/>
 
-  <br><br>
+<a href="https://github.com/iremasyaa">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FF69B4&center=true&vCenter=true&width=650&lines=%E2%9C%A8+Merhaba%2C+ben+%C4%B0rem!;%F0%9F%A7%9A+Kodla+biraz+sihir+yap%C4%B1yorum;%F0%9F%92%BB+ASP.NET+Core+MVC+%7C+C%23+%7C+SQL+Server;%F0%9F%8C%99+Yeni+%C5%9Feyler+%C3%B6%C4%9Frenmeye+bay%C4%B1l%C4%B1yorum" alt="Typing SVG"/>
+</a>
 
-  <!-- İletişim Rozetleri -->
-  <a href="https://www.linkedin.com/in/-iremaltun/"><img src="https://img.shields.io/badge/LINKEDIN-4169E1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:iremasyaaltun@gmail.com"><img src="https://img.shields.io/badge/EMAIL-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<br/>
+
+<a href="https://www.linkedin.com/in/-iremaltun/"><img src="https://img.shields.io/badge/LinkedIn-C38BFF?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:iremasyaaltun@gmail.com"><img src="https://img.shields.io/badge/E--posta-FF69B4?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<img src="https://komarev.com/ghpvc/?username=iremasyaa&color=ff69b4&style=for-the-badge&label=PROF%C4%B0L+Z%C4%B0YARET%C4%B0"/>
+
+<img src="./assets/divider.svg" width="100%"/>
 
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
+## 🧚‍♀️ Hakkımda
 
-### 🎓 Hakkımda
+- 🎓 **Atatürk Üniversitesi**'nde Bilgisayar Mühendisliği öğrencisiyim.
+- 💻 **ASP.NET Core MVC, Entity Framework Core ve SQL Server** ile web ve e-ticaret projeleri geliştiriyorum.
+- 🧩 **C ve C++** ile algoritma, veri yapıları ve problem çözme pratikleri yapıyorum.
+- 🌱 Ders ve kişisel projelerimle frontend ve backend üzerine çalışıyorum.
+- ⚡ İlgi alanlarım: web geliştirme, veritabanı tasarımı, yapay zekâ ve yeni teknolojiler.
+- 📍 Erzurum
 
-- 🎓 **Atatürk Üniversitesi'nde Bilgisayar Mühendisliği** öğrencisiyim.
-- 💻 **ASP.NET Core MVC, Entity Framework Core ve SQL Server** kullanarak web ve e-ticaret projeleri geliştiriyorum.
-- 🧩 **C ve C++** dilleriyle temel algoritmalar, veri yapıları ve problem çözme pratikleri yapıyorum.
-- 🌱 Derslerim ve kişisel projelerim aracılığıyla frontend ve backend üzerine çalışıyorum.
-- 📫 İletişim için: 📧 iremasyaaltun@gmail.com | 💼 https://www.linkedin.com/in/-iremaltun/
-- ⚡ İlgi alanlarım: web geliştirme, veritabanı tasarımı, yapay zeka ve yeni teknolojiler öğrenmek.
+<div align="center"><img src="./assets/divider.svg" width="100%"/></div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
+## ✨ Sihirli Araç Çantam
 
-### 🛠️ Öğrendiğim & Kullandığım Teknolojiler
-
-<br>
-
-<table align="center">
-  <tr>
-    <th align="center"><img src="https://img.shields.io/badge/🌐_Frontend_Geliştirme-FF69B4?style=for-the-badge&labelColor=2C2C2A" /></th>
-    <th align="center"><img src="https://img.shields.io/badge/⚙️_Backend_Geliştirme-8A2BE2?style=for-the-badge&labelColor=2C2C2A" /></th>
-    <th align="center"><img src="https://img.shields.io/badge/🗄️_Veritabanı_&_Araçlar-3B82F6?style=for-the-badge&labelColor=2C2C2A" /></th>
-  </tr>
-  <tr>
-    <td align="center">
-      <br>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="50" height="50" alt="HTML5" style="margin: 0 5px;" />
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="50" height="50" alt="CSS3" style="margin: 0 5px;" />
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="50" height="50" alt="JavaScript" style="margin: 0 5px;" />
-      <br><br>
-    </td>
-    <td align="center">
-      <br>
-      <img src="https://skillicons.dev/icons?i=c" width="50" height="50" alt="C" style="margin: 0 5px;" />
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="50" height="50" alt="C++" style="margin: 0 5px;" />
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="50" height="50" alt="C#" style="margin: 0 5px;" />
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" width="50" height="50" alt=".NET" style="margin: 0 5px;" />
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="50" height="50" alt="Java" style="margin: 0 5px;" />
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="50" height="50" alt="Python" style="margin: 0 5px;" />
-      <br><br>
-    </td>
-    <td align="center">
-      <br>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="50" height="50" alt="MySQL" style="margin: 0 5px;" />
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="50" height="50" alt="SQL Server" style="margin: 0 5px;" />
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="50" height="50" alt="Git" style="margin: 0 5px;" />
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="50" height="50" alt="GitHub" style="margin: 0 5px;" />
-      <br><br>
-    </td>
-  </tr>
-</table>
-
-<br>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
-
-### 📚 Geliştirdiğim Projeler
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/iremasyaa/ClothingStore"><img src="https://img.shields.io/badge/🛍️_ClothingStore-FF69B4?style=for-the-badge&labelColor=2C2C2A" /></a><br/><br/>
-      ASP.NET Core MVC, EF Core ve SQL Server ile geliştirdiğim; kişisel kayıtlar, dijital gardırop ve sanal stil deneme özellikli bir e-ticaret öğrenci projesi.
-      <br/><br/>
-      <a href="https://github.com/iremasyaa/ClothingStore">
-        <img src="https://img.shields.io/badge/GitHub-Depoyu_İncele-FF69B4?style=flat-square&logo=github&logoColor=white" alt="GitHub Repo" />
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/iremasyaa/BookStore"><img src="https://img.shields.io/badge/📚_BookStore-8A2BE2?style=for-the-badge&labelColor=2C2C2A" /></a><br/><br/>
-      Kitapyurdu.com'dan ilham alınarak ASP.NET Core MVC ve Entity Framework Core ile pratik amaçlı geliştirilmiş çevrimiçi kitap satış uygulaması.
-      <br/><br/>
-      <a href="https://github.com/iremasyaa/BookStore">
-        <img src="https://img.shields.io/badge/GitHub-Depoyu_İncele-8A2BE2?style=flat-square&logo=github&logoColor=white" alt="GitHub Repo" />
-      </a>
-  </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/iremasyaa/c-cpp-programming-exercises"><img src="https://img.shields.io/badge/🧮_C--CPP_Programming_Exercises-3B82F6?style=for-the-badge&labelColor=2C2C2A" /></a><br/><br/>
-      C and C++ dersleri ve pratikleri kapsamında yazdığım temel çözüm çözümleri ve problem çözmeleri.
-      <br/><br/>
-      <a href="https://github.com/iremasyaa/c-cpp-programming-exercises">
-        <img src="https://img.shields.io/badge/GitHub-Depoyu_İncele-3B82F6?style=flat-square&logo=github&logoColor=white" alt="GitHub Repo" />
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/iremasyaa/Retro-Game-Collection"><img src="https://img.shields.io/badge/🕹️_Retro_Game_Collection-0891B2?style=for-the-badge&labelColor=2C2C2A" /></a><br/><br/>
-      Saf JavaScript ve WebGL ile yazılmış, tarayıcıda oynanan 10 oyunluk retro koleksiyon: 3D satranç, tavla ve dama, Amiral Battı, Mayın Tarlası ve daha fazlası. Tek HTML dosyası, internetsiz çalışır.
-      <br/><br/>
-      <a href="https://github.com/iremasyaa/Retro-Game-Collection">
-        <img src="https://img.shields.io/badge/GitHub-Depoyu_İncele-0891B2?style=flat-square&logo=github&logoColor=white" alt="GitHub Repo" />
-      </a>
-      <a href="https://iremasyaa.github.io/Retro-Game-Collection/">
-        <img src="https://img.shields.io/badge/Canlı_Demo-Oyna-0891B2?style=flat-square&logo=githubpages&logoColor=white" alt="Canlı Demo" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
-
-### 📊 İstatistiklerim
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=iremasyaa&theme=default&hide_border=true&fire=D4537E&ring=7F77DD&currStreakLabel=7F77DD" alt="Streak Stats" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,cs,dotnet,c,cpp,java,mysql,git,github&perline=11&theme=dark"/>
+  <br/>
+  <img src="https://img.shields.io/badge/SQL_Server-FF69B4?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Entity_Framework_Core-C38BFF?style=flat-square&logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ASP.NET_Core_MVC-8A2BE2?style=flat-square&logo=dotnet&logoColor=white"/>
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
+<div align="center"><img src="./assets/divider.svg" width="100%"/></div>
+
+## 🌙 Projelerim
+
+| ✦ Proje | ✦ Açıklama |
+|---|---|
+| 👗 [**ClothingStore**](https://github.com/iremasyaa/ClothingStore) | ASP.NET Core MVC, EF Core ve SQL Server ile; dijital gardırop ve sanal stil deneme özellikli e-ticaret platformu |
+| 📚 [**BookStore**](https://github.com/iremasyaa/BookStore) | Kitapyurdu'ndan ilham alan, ASP.NET Core MVC ve EF Core ile geliştirilmiş çevrimiçi kitap satış uygulaması |
+| 🧩 [**c-cpp-programming-exercises**](https://github.com/iremasyaa/c-cpp-programming-exercises) | C ve C++ ile temel algoritma çözümleri ve problem çözme pratikleri |
+
+<div align="center"><img src="./assets/divider.svg" width="100%"/></div>
+
+## 💫 İstatistiklerim
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=iremasyaa&show_icons=true&hide_border=true&bg_color=1a0b2e&title_color=ff69b4&icon_color=c38bff&text_color=f3dcff&ring_color=ff69b4"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iremasyaa&layout=compact&hide=html&hide_border=true&bg_color=1a0b2e&title_color=ff69b4&text_color=f3dcff"/>
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=iremasyaa&hide_border=true&background=1A0B2E&ring=FF69B4&fire=C38BFF&currStreakLabel=FF69B4&sideLabels=F3DCFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=C9A8E8&stroke=36115A"/>
+  <br/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=iremasyaa&bg_color=1a0b2e&color=f3dcff&line=ff69b4&point=c38bff&area=true&area_color=ff69b4&hide_border=true"/>
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36115a,50:c38bff,100:ff69b4&height=120&section=footer&text=%E2%9C%A6%20inan%20kodla%20parla%20%E2%9C%A6&fontSize=20&fontColor=ffffff&fontAlignY=70"/>
+</div>
