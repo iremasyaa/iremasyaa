@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150">
+<defs>
+<linearGradient id="nm" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#ff6fb5"/><stop offset="0.5" stop-color="#9b5cff"/><stop offset="1" stop-color="#4fb8f0"/><animateTransform attributeName="gradientTransform" type="translate" values="0 0;1 0;0 0" dur="4s" repeatCount="indefinite"/></linearGradient>
+<g id="bfly"><path d="M0,1h3v1h-3z M10,1h3v1h-3z M0,2h5v2h-5z M8,2h5v2h-5z M1,4h4v1h-4z M8,4h4v1h-4z M2,5h3v1h-3z M8,5h3v1h-3z"/><path fill="#ffffff" d="M1,2h1v1h-1z M11,2h1v1h-1z M3,3h1v1h-1z M9,3h1v1h-1z"/><path fill="#7a2d8c" d="M0,1h1v1h-1z M12,1h1v1h-1z M0,3h1v1h-1z M12,3h1v1h-1z"/><path fill="#8fd8ff" d="M1,6h4v2h-4z M8,6h4v2h-4z M2,8h3v1h-3z M8,8h3v1h-3z M3,9h2v1h-2z M8,9h2v1h-2z"/><path fill="#ffffff" d="M2,7h1v1h-1z M10,7h1v1h-1z"/><path fill="#2a0d4a" d="M6,2h1v7h-1z M4,0h1v1h-1z M8,0h1v1h-1z M5,1h1v1h-1z M7,1h1v1h-1z"/></g>
+<g id="tulip"><path d="M1,0h1v1h-1z M3,0h1v1h-1z M5,0h1v1h-1z M1,1h5v3h-5z M2,4h3v1h-3z"/><path fill="#ffffff" fill-opacity="0.6" d="M2,1h1v2h-1z"/><path fill="#000000" fill-opacity="0.22" d="M5,1h1v3h-1z M4,4h1v1h-1z"/><path fill="#4fc98a" d="M3,5h1v7h-1z"/><path fill="#6fe3b0" d="M1,7h2v1h-2z M0,8h2v1h-2z M4,9h2v1h-2z M5,10h2v1h-2z"/><path fill="#3aa874" d="M1,8h1v1h-1z M5,10h1v1h-1z"/></g>
+<g id="daisy"><path d="M3,0h3v3h-3z M3,6h3v3h-3z M0,3h3v3h-3z M6,3h3v3h-3z M1,1h2v2h-2z M6,1h2v2h-2z M1,6h2v2h-2z M6,6h2v2h-2z"/><path fill="#c9a6ea" fill-opacity="0.7" d="M3,8h3v1h-3z M8,3h1v3h-1z M6,7h2v1h-2z"/><path fill="#ffe36b" d="M3,3h3v3h-3z"/><path fill="#f0a83c" d="M5,4h1v2h-1z M4,5h1v1h-1z"/><path fill="#4fc98a" d="M4,9h1v4h-1z"/><path fill="#6fe3b0" d="M2,10h2v1h-2z M5,11h2v1h-2z"/></g>
+<style>.px{shape-rendering:crispEdges}</style>
+</defs>
+<text x="450" y="34" text-anchor="middle" font-family="'Lucida Console','Courier New',monospace" font-weight="700" font-size="18" letter-spacing="2" fill="url(#nm)">★ inan · kodla · parla ★</text>
+<g class="px">
+<g transform="translate(200 40)"><g><g><use href="#bfly" fill="#ff8fcf" transform="scale(3) translate(-6.5 -4.5)"/><animateTransform attributeName="transform" type="scale" values="1 1;0.3 1;1 1" dur="0.6s" repeatCount="indefinite"/></g><animateTransform attributeName="transform" type="translate" values="0 0;10 -8;0 0" dur="3s" repeatCount="indefinite"/></g></g>
+<g transform="translate(660 36)"><g><g><use href="#bfly" fill="#8fd8ff" transform="scale(3) translate(-6.5 -4.5)"/><animateTransform attributeName="transform" type="scale" values="1 1;0.3 1;1 1" dur="0.5s" repeatCount="indefinite"/></g><animateTransform attributeName="transform" type="translate" values="0 0;-10 -6;0 0" dur="3.4s" repeatCount="indefinite"/></g></g>
+<path fill="#6a3fb0" d="M0,150 V96 H90 V88 H200 V82 H300 V90 H420 V84 H540 V78 H660 V86 H780 V80 H900 V150Z"/>
+<path fill="#4a2c8f" d="M0,150 V100 H90 V92 H200 V86 H300 V94 H420 V88 H540 V82 H660 V90 H780 V84 H900 V150Z"/>
+<path fill="#3a2a80" d="M0,150 V112 H100 V106 H220 V112 H340 V116 H560 V110 H680 V104 H800 V110 H900 V150Z"/>
+<path fill="#1d1450" d="M0,150 V116 H100 V110 H220 V116 H340 V120 H560 V114 H680 V108 H800 V114 H900 V150Z"/>
+<rect x="150" y="80" width="4" height="4" fill="#fff7a8"><animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite"/></rect>
+<rect x="560" y="70" width="4" height="4" fill="#fff7a8"><animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/></rect>
+<rect x="780" y="60" width="4" height="4" fill="#fff7a8"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.8s" repeatCount="indefinite"/></rect>
+<g transform="translate(30 68)"><g><use href="#tulip" fill="#ff8fcf" transform="scale(4)"/><animateTransform attributeName="transform" type="rotate" values="-4 14 48;4 14 48;-4 14 48" dur="3s" repeatCount="indefinite"/></g></g>
+<g transform="translate(150 71)"><g><use href="#daisy" fill="#ffe6f4" transform="scale(3)"/><animateTransform attributeName="transform" type="rotate" values="4 13 39;-4 13 39;4 13 39" dur="3.4s" repeatCount="indefinite"/></g></g>
+<g transform="translate(260 68)"><g><use href="#tulip" fill="#8fd8ff" transform="scale(4)"/><animateTransform attributeName="transform" type="rotate" values="4 14 48;-4 14 48;4 14 48" dur="2.8s" repeatCount="indefinite"/></g></g>
+<g transform="translate(400 81)"><g><use href="#daisy" fill="#e3d1ff" transform="scale(3)"/><animateTransform attributeName="transform" type="rotate" values="-4 13 39;4 13 39;-4 13 39" dur="3.1s" repeatCount="indefinite"/></g></g>
+<g transform="translate(500 72)"><g><use href="#tulip" fill="#c9a0ff" transform="scale(4)"/><animateTransform attributeName="transform" type="rotate" values="-4 14 48;4 14 48;-4 14 48" dur="3.6s" repeatCount="indefinite"/></g></g>
+<g transform="translate(610 75)"><g><use href="#daisy" fill="#ffffff" transform="scale(3)"/><animateTransform attributeName="transform" type="rotate" values="4 13 39;-4 13 39;4 13 39" dur="2.9s" repeatCount="indefinite"/></g></g>
+<g transform="translate(720 60)"><g><use href="#tulip" fill="#ff8fcf" transform="scale(4)"/><animateTransform attributeName="transform" type="rotate" values="4 14 48;-4 14 48;4 14 48" dur="3.3s" repeatCount="indefinite"/></g></g>
+<g transform="translate(810 75)"><g><use href="#daisy" fill="#d6f0ff" transform="scale(3)"/><animateTransform attributeName="transform" type="rotate" values="-4 13 39;4 13 39;-4 13 39" dur="3s" repeatCount="indefinite"/></g></g>
+<g transform="translate(860 66)"><g><use href="#tulip" fill="#8fd8ff" transform="scale(4)"/><animateTransform attributeName="transform" type="rotate" values="-4 14 48;4 14 48;-4 14 48" dur="3.5s" repeatCount="indefinite"/></g></g>
+</g>
+</svg>
