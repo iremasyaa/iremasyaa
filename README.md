@@ -14,12 +14,13 @@
 
 </div>
 
-- 🎓 **Atatürk Üniversitesi**'nde Bilgisayar Mühendisliği öğrencisiyim.
-- 💻 **ASP.NET Core MVC, Entity Framework Core ve SQL Server** ile web ve e-ticaret projeleri geliştiriyorum.
-- 🧩 **C ve C++** ile algoritma, veri yapıları ve problem çözme pratikleri yapıyorum.
-- 🌱 Ders ve kişisel projelerimle frontend ve backend üzerine çalışıyorum.
-- ⚡ İlgi alanlarım: web geliştirme, veritabanı tasarımı, yapay zekâ ve yeni teknolojiler.
-- 📍 Erzurum
+- Atatürk Üniversitesi'nde Bilgisayar Mühendisliği öğrencisiyim.
+- ASP.NET Core MVC, Entity Framework Core ve SQL Server ile web uygulamaları geliştiriyorum. [ClothingStore](https://github.com/iremasyaa/ClothingStore) ve [BookStore](https://github.com/iremasyaa/BookStore) bu alandaki projelerim.
+- ARES Teknofest Savaşan İHA takımının yazılım ekibindeyim. Yer kontrol istasyonu tarafında çalışıyorum ve [Mini YKİ](https://github.com/iremasyaa/mini-yki)'yi Python, PySide6 ve pymavlink ile geliştirdim.
+- Huawei Student Developers (HSD) Türkiye'de Medium ekibinin lideriyim. Ekibin teknik yazılarını yazıyor ve düzenliyorum.
+- C ve C++ ile algoritma ve veri yapıları üzerine çalışıyorum.
+- İlgi alanlarım: backend geliştirme, veritabanı tasarımı ve yapay zekâ.
+- Erzurum
 
 <div align="center">
 
