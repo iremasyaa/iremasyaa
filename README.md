@@ -12,17 +12,7 @@
 
 <h3>🦋 Hakkımda</h3>
 
-</div>
-
-- Atatürk Üniversitesi'nde Bilgisayar Mühendisliği öğrencisiyim.
-- ASP.NET Core MVC, Entity Framework Core ve SQL Server ile web uygulamaları geliştiriyorum. [ClothingStore](https://github.com/iremasyaa/ClothingStore) ve [BookStore](https://github.com/iremasyaa/BookStore) bu alandaki projelerim.
-- ARES Teknofest Savaşan İHA takımının yazılım ekibindeyim. Yer kontrol istasyonu tarafında çalışıyorum ve [Mini YKİ](https://github.com/iremasyaa/mini-yki)'yi Python, PySide6 ve pymavlink ile geliştirdim.
-- Huawei Student Developers (HSD) Türkiye'de Medium ekibinin lideriyim. Ekibin teknik yazılarını yazıyor ve düzenliyorum.
-- C ve C++ ile algoritma ve veri yapıları üzerine çalışıyorum.
-- İlgi alanlarım: backend geliştirme, veritabanı tasarımı ve yapay zekâ.
-- Erzurum
-
-<div align="center">
+<img src="assets/about.svg" width="100%" alt="Atatürk Üniversitesi Bilgisayar Mühendisliği öğrencisi. ASP.NET Core MVC ile web uygulamaları, ARES Teknofest Savaşan İHA takımında Mini YKİ, HSD Türkiye Medium ekibi lideri."/>
 
 <img src="assets/divider.svg" width="100%"/>
 
