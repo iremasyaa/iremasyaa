@@ -2,7 +2,7 @@
 
 <img src="assets/header.svg" width="100%" alt="İrem Altun - Bilgisayar Mühendisliği öğrencisi"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&pause=1200&color=FF8FCF&center=true&vCenter=true&width=650&lines=%F0%9F%8C%B8+Merhaba%2C+ben+%C4%B0rem!;%F0%9F%A6%8B+Kodla+k%C3%BC%C3%A7%C3%BCk+sihirler+yap%C4%B1yorum;%F0%9F%92%BB+ASP.NET+Core+MVC+%7C+C%23+%7C+SQL+Server" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=28&pause=1200&color=FF8FCF&center=true&vCenter=true&width=900&lines=%F0%9F%8C%B8+Merhaba%2C+ben+%C4%B0rem!;%F0%9F%8E%93+Atat%C3%BCrk+%C3%9Cniversitesi%27nde+Bilgisayar+M%C3%BChendisli%C4%9Fi+%C3%B6%C4%9Frencisiyim;%F0%9F%92%BB+ASP.NET+Core+MVC+%7C+C%23+%7C+SQL+Server" alt="Typing SVG"/>
 
 <a href="https://www.linkedin.com/in/%C4%B1remaltun/"><img src="https://img.shields.io/badge/LinkedIn-8FD8FF?style=for-the-badge&logo=linkedin&logoColor=1b1450"/></a>
 <a href="mailto:iremasyaaltun@gmail.com"><img src="https://img.shields.io/badge/E--posta-FF8FCF?style=for-the-badge&logo=gmail&logoColor=1b1450"/></a>
@@ -36,6 +36,7 @@
 
 <h3>🌙 Projelerim</h3>
 
+<a href="https://github.com/iremasyaa/mini-yki"><img src="https://github-readme-stats.vercel.app/api/pin/?username=iremasyaa&repo=mini-yki&hide_border=true&bg_color=1b1450&title_color=ff8fcf&icon_color=8fd8ff&text_color=e9dcff"/></a>
 <a href="https://github.com/iremasyaa/ClothingStore"><img src="https://github-readme-stats.vercel.app/api/pin/?username=iremasyaa&repo=ClothingStore&hide_border=true&bg_color=1b1450&title_color=ff8fcf&icon_color=8fd8ff&text_color=e9dcff"/></a>
 <a href="https://github.com/iremasyaa/BookStore"><img src="https://github-readme-stats.vercel.app/api/pin/?username=iremasyaa&repo=BookStore&hide_border=true&bg_color=1b1450&title_color=ff8fcf&icon_color=8fd8ff&text_color=e9dcff"/></a>
 <a href="https://github.com/iremasyaa/Retro-Game-Collection"><img src="https://github-readme-stats.vercel.app/api/pin/?username=iremasyaa&repo=Retro-Game-Collection&hide_border=true&bg_color=1b1450&title_color=ff8fcf&icon_color=8fd8ff&text_color=e9dcff"/></a>
