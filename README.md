@@ -36,7 +36,7 @@
 
 <h3>🌙 Projelerim</h3>
 
-<a href="https://github.com/iremasyaa/mini-yki"><img src="https://github-readme-stats.vercel.app/api/pin/?username=iremasyaa&repo=mini-yki&hide_border=true&bg_color=1b1450&title_color=ff8fcf&icon_color=8fd8ff&text_color=e9dcff"/></a>
+<a href="https://github.com/iremasyaa/mini-yki"><img src="assets/mini-yki-card.svg" alt="mini-yki"/></a>
 <a href="https://github.com/iremasyaa/ClothingStore"><img src="https://github-readme-stats.vercel.app/api/pin/?username=iremasyaa&repo=ClothingStore&hide_border=true&bg_color=1b1450&title_color=ff8fcf&icon_color=8fd8ff&text_color=e9dcff"/></a>
 <a href="https://github.com/iremasyaa/BookStore"><img src="https://github-readme-stats.vercel.app/api/pin/?username=iremasyaa&repo=BookStore&hide_border=true&bg_color=1b1450&title_color=ff8fcf&icon_color=8fd8ff&text_color=e9dcff"/></a>
 <a href="https://github.com/iremasyaa/Retro-Game-Collection"><img src="https://github-readme-stats.vercel.app/api/pin/?username=iremasyaa&repo=Retro-Game-Collection&hide_border=true&bg_color=1b1450&title_color=ff8fcf&icon_color=8fd8ff&text_color=e9dcff"/></a>
