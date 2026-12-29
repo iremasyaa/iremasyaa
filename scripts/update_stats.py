@@ -1,11 +1,12 @@
 import datetime as dt
+import glob
 import json
 import os
 import re
 import urllib.request
 
 LOGIN = "iremasyaa"
-SVG = "assets/profile.svg"
+SVGS = ["assets/profile.svg"] + sorted(glob.glob("assets/s/*.svg"))
 TOKEN = os.environ["GITHUB_TOKEN"]
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
@@ -91,10 +92,11 @@ def main():
         "st-long": str(longest),
         "st-long-range": f"{fmt(best[0])} – {fmt(best[1])}" if longest else "",
     }
-    svg = open(SVG, encoding="utf-8").read()
-    for key, val in values.items():
-        svg = re.sub(rf'(<text id="{key}"[^>]*>)[^<]*(</text>)', rf"\g<1>{val}\g<2>", svg)
-    open(SVG, "w", encoding="utf-8").write(svg)
+    for path in SVGS:
+        svg = open(path, encoding="utf-8").read()
+        for key, val in values.items():
+            svg = re.sub(rf'(<text id="{key}"[^>]*>)[^<]*(</text>)', rf"\g<1>{val}\g<2>", svg)
+        open(path, "w", encoding="utf-8").write(svg)
     print(values)
 
 
