@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 1673 900 260">
+<svg xmlns="http://www.w3.org/2000/svg" width="125" height="28" viewBox="238 328 125 28">
 <defs>
 <linearGradient id="kenar" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#ff6fb5"/><stop offset="0.5" stop-color="#9b5cff"/><stop offset="1" stop-color="#4fb8f0"/><animateTransform attributeName="gradientTransform" type="translate" values="0 0;1 0;0 0" dur="6s" repeatCount="indefinite"/></linearGradient>
 <linearGradient id="zemin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1450"/><stop offset="1" stop-color="#2a1a6a"/></linearGradient>
@@ -140,14 +140,26 @@
 <rect x="0" y="1907" width="900" height="26" fill="#3e2588"/>
 <use href="#tulip" fill="#ff8fcf" class="px" transform="translate(30 1873) scale(4)"/><use href="#daisy" fill="#e3d1ff" class="px" transform="translate(94 1883) scale(3)"/><use href="#tulip" fill="#8fd8ff" class="px" transform="translate(158 1873) scale(4)"/><use href="#daisy" fill="#e3d1ff" class="px" transform="translate(222 1883) scale(3)"/><use href="#tulip" fill="#c9a0ff" class="px" transform="translate(286 1873) scale(4)"/><use href="#daisy" fill="#e3d1ff" class="px" transform="translate(350 1883) scale(3)"/><use href="#tulip" fill="#ff8fcf" class="px" transform="translate(414 1873) scale(4)"/><use href="#daisy" fill="#e3d1ff" class="px" transform="translate(478 1883) scale(3)"/><use href="#tulip" fill="#8fd8ff" class="px" transform="translate(542 1873) scale(4)"/><use href="#daisy" fill="#e3d1ff" class="px" transform="translate(606 1883) scale(3)"/><use href="#tulip" fill="#c9a0ff" class="px" transform="translate(670 1873) scale(4)"/><use href="#daisy" fill="#e3d1ff" class="px" transform="translate(734 1883) scale(3)"/><use href="#tulip" fill="#ff8fcf" class="px" transform="translate(798 1873) scale(4)"/><use href="#daisy" fill="#e3d1ff" class="px" transform="translate(862 1883) scale(3)"/>
 <rect x="870" y="420" width="3" height="3" fill="#fff7a8" class="px"><animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite"/></rect><rect x="30" y="600" width="3" height="3" fill="#fff7a8" class="px"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.6s" repeatCount="indefinite"/></rect><rect x="868" y="760" width="3" height="3" fill="#fff7a8" class="px"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.9s" repeatCount="indefinite"/></rect><rect x="24" y="980" width="3" height="3" fill="#fff7a8" class="px"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.3s" repeatCount="indefinite"/></rect><rect x="874" y="1150" width="3" height="3" fill="#fff7a8" class="px"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.1s" repeatCount="indefinite"/></rect>
-<rect x="257" y="330" width="113" height="24" rx="5" fill="#1b1450" stroke="#8fd8ff" stroke-width="1.5"/>
-<rect x="263" y="335" width="22" height="14" rx="3" fill="#8fd8ff"/>
-<text x="274" y="346" class="ic" text-anchor="middle">in</text>
-<text x="293" y="347" class="chip">LinkedIn</text>
-<rect x="381" y="330" width="93" height="24" rx="5" fill="#1b1450" stroke="#ff8fcf" stroke-width="1.5"/>
-<rect x="387" y="335" width="22" height="14" rx="3" fill="#ff8fcf"/>
-<text x="398" y="346" class="ic" text-anchor="middle">@</text>
-<text x="417" y="347" class="chip">Email</text>
+<rect x="244" y="330" width="113" height="24" rx="5" fill="#1b1450" stroke="#8fd8ff" stroke-width="1.5"/>
+<rect x="250" y="335" width="22" height="14" rx="3" fill="#8fd8ff"/>
+<text x="261" y="346" class="ic" text-anchor="middle">in</text>
+<text x="280" y="347" class="chip">LinkedIn</text>
+<rect x="369" y="330" width="93" height="24" rx="5" fill="#1b1450" stroke="#ff8fcf" stroke-width="1.5"/>
+<rect x="375" y="335" width="22" height="14" rx="3" fill="#ff8fcf"/>
+<text x="386" y="346" class="ic" text-anchor="middle">@</text>
+<text x="405" y="347" class="chip">Email</text>
+<rect x="474" y="330" width="182" height="24" rx="5" fill="#1b1450" stroke="#c9a0ff" stroke-width="1.5"/>
+<rect x="480" y="335" width="22" height="14" rx="3" fill="#c9a0ff"/>
+<rect x="484" y="340" width="14" height="1" fill="#1b1450"/>
+<rect x="483" y="341" width="16" height="3" fill="#1b1450"/>
+<rect x="484" y="344" width="14" height="1" fill="#1b1450"/>
+<rect x="486" y="339" width="10" height="1" fill="#1b1450"/>
+<rect x="486" y="345" width="10" height="1" fill="#1b1450"/>
+<rect x="489" y="340" width="4" height="4" fill="#c9a0ff"/>
+<rect x="490" y="341" width="2" height="2" fill="#1b1450"/>
+<text x="510" y="347" class="chip">Profile views</text>
+<rect x="602" y="335" width="48" height="14" rx="3" fill="#c9a0ff"/>
+<text id="st-views" x="626" y="346" class="tag" text-anchor="middle">125</text>
 <use href="#kalp" fill="#ff8fcf" class="px" transform="translate(48 385) scale(2.2)"/>
 <text x="72" y="398" class="sec" fill="#ff8fcf">ABOUT ME</text>
 <line x1="189" y1="393" x2="852" y2="393" stroke="#3d2585" stroke-width="2" stroke-dasharray="4 6"/>

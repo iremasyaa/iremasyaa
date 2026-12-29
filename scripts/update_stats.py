@@ -34,6 +34,20 @@ def gql(variables):
     return body["data"]["user"]
 
 
+def profile_views():
+    # komarev only serves the count inside its badge; this request itself adds one view
+    url = f"https://komarev.com/ghpvc/?username={LOGIN}"
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "profile-stats-action"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            svg = r.read().decode("utf-8", "replace")
+        nums = re.findall(r">\s*([\d,.]+[KkMm]?)\s*</text>", svg)
+        return nums[-1] if nums else None
+    except Exception as e:  # keep the last value if the service is down
+        print("views:", e)
+        return None
+
+
 def days_between(start, end):
     days = {}
     cur = start
@@ -92,6 +106,9 @@ def main():
         "st-long": str(longest),
         "st-long-range": f"{fmt(best[0])} – {fmt(best[1])}" if longest else "",
     }
+    views = profile_views()
+    if views:
+        values["st-views"] = views
     for path in SVGS:
         svg = open(path, encoding="utf-8").read()
         for key, val in values.items():
