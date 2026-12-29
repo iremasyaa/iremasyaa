@@ -315,7 +315,7 @@
 <text x="72" y="1707" class="sec" fill="#8fd8ff">GITHUB ACTIVITY</text>
 <line x1="277" y1="1702" x2="852" y2="1702" stroke="#3d2585" stroke-width="2" stroke-dasharray="4 6"/>
 <rect x="48" y="1727" width="257" height="124" rx="10" fill="#22185c" stroke="#ff8fcf" stroke-opacity="0.6" stroke-width="2"/>
-<text id="st-total" x="177" y="1785" class="num" text-anchor="middle">71</text>
+<text id="st-total" x="177" y="1785" class="num" text-anchor="middle">75</text>
 <text x="177" y="1821" class="e" fill="#ff8fcf" text-anchor="middle">TOTAL CONTRIBUTIONS</text>
 <text id="st-total-range" x="177" y="1839" class="tech" text-anchor="middle">Mar 27, 2025 – Present</text>
 <rect x="321" y="1727" width="257" height="124" rx="10" fill="#22185c" stroke="#c9a0ff" stroke-opacity="0.6" stroke-width="2"/>
