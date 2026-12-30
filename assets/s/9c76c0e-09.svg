@@ -159,7 +159,7 @@
 <rect x="490" y="341" width="2" height="2" fill="#1b1450"/>
 <text x="510" y="347" class="chip">Profile views</text>
 <rect x="602" y="335" width="48" height="14" rx="3" fill="#c9a0ff"/>
-<text id="st-views" x="626" y="346" class="tag" text-anchor="middle">130</text>
+<text id="st-views" x="626" y="346" class="tag" text-anchor="middle">135</text>
 <use href="#kalp" fill="#ff8fcf" class="px" transform="translate(48 385) scale(2.2)"/>
 <text x="72" y="398" class="sec" fill="#ff8fcf">ABOUT ME</text>
 <line x1="189" y1="393" x2="852" y2="393" stroke="#3d2585" stroke-width="2" stroke-dasharray="4 6"/>
