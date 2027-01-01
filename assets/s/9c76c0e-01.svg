@@ -159,7 +159,7 @@
 <rect x="490" y="341" width="2" height="2" fill="#1b1450"/>
 <text x="510" y="347" class="chip">Profile views</text>
 <rect x="602" y="335" width="48" height="14" rx="3" fill="#c9a0ff"/>
-<text id="st-views" x="626" y="346" class="tag" text-anchor="middle">136</text>
+<text id="st-views" x="626" y="346" class="tag" text-anchor="middle">142</text>
 <use href="#kalp" fill="#ff8fcf" class="px" transform="translate(48 385) scale(2.2)"/>
 <text x="72" y="398" class="sec" fill="#ff8fcf">ABOUT ME</text>
 <line x1="189" y1="393" x2="852" y2="393" stroke="#3d2585" stroke-width="2" stroke-dasharray="4 6"/>
@@ -321,19 +321,19 @@
 <text x="72" y="1703" class="sec" fill="#8fd8ff">GITHUB ACTIVITY</text>
 <line x1="277" y1="1698" x2="852" y2="1698" stroke="#3d2585" stroke-width="2" stroke-dasharray="4 6"/>
 <rect x="48" y="1723" width="257" height="124" rx="10" fill="#22185c" stroke="#ff8fcf" stroke-opacity="0.6" stroke-width="2"/>
-<text id="st-total" x="177" y="1781" class="num" text-anchor="middle">80</text>
+<text id="st-total" x="177" y="1781" class="num" text-anchor="middle">186</text>
 <text x="177" y="1817" class="e" fill="#ff8fcf" text-anchor="middle">TOTAL CONTRIBUTIONS</text>
 <text id="st-total-range" x="177" y="1835" class="tech" text-anchor="middle">Mar 27, 2025 – Present</text>
 <rect x="321" y="1723" width="257" height="124" rx="10" fill="#22185c" stroke="#c9a0ff" stroke-opacity="0.6" stroke-width="2"/>
 <circle cx="450" cy="1767" r="27" fill="none" stroke="#c9a0ff" stroke-width="4"/>
 <use href="#kalp" fill="#ff8fcf" class="px" transform="translate(443 1729) scale(2)"/>
-<text id="st-cur" x="450" y="1777" class="num" text-anchor="middle">0</text>
+<text id="st-cur" x="450" y="1777" class="num" text-anchor="middle">1</text>
 <text x="450" y="1817" class="e" fill="#c9a0ff" text-anchor="middle">CURRENT STREAK</text>
-<text id="st-cur-range" x="450" y="1835" class="tech" text-anchor="middle">Jan 1</text>
+<text id="st-cur-range" x="450" y="1835" class="tech" text-anchor="middle">Jan 1 – Jan 1</text>
 <rect x="595" y="1723" width="257" height="124" rx="10" fill="#22185c" stroke="#8fd8ff" stroke-opacity="0.6" stroke-width="2"/>
-<text id="st-long" x="723" y="1781" class="num" text-anchor="middle">2</text>
+<text id="st-long" x="723" y="1781" class="num" text-anchor="middle">5</text>
 <text x="723" y="1817" class="e" fill="#8fd8ff" text-anchor="middle">LONGEST STREAK</text>
-<text id="st-long-range" x="723" y="1835" class="tech" text-anchor="middle">May 17 – May 18</text>
+<text id="st-long-range" x="723" y="1835" class="tech" text-anchor="middle">Dec 17 – Dec 21</text>
 </g>
 <rect x="2" y="2" width="896" height="1929" rx="17" fill="none" stroke="url(#kenar)" stroke-width="3"/>
 </svg>
